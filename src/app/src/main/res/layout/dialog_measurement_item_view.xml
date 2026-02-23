@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+
+    <TextView
+        android:id="@+id/tv_dialog_measuremnt_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_marginBottom="@dimen/five_margin"
+        android:layout_marginLeft="@dimen/margin_betwen_views"
+        android:layout_marginTop="@dimen/margin_betwen_views"
+        android:hint="@string/measurement_value"
+        android:padding="@dimen/five_margin"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="@dimen/et_text_size" />
+
+    <EditText
+        android:id="@+id/et_dialog_measuremnt_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/five_margin"
+        android:layout_marginLeft="@dimen/five_margin"
+        android:layout_marginTop="@dimen/margin_betwen_views"
+        android:layout_toRightOf="@id/tv_dialog_measuremnt_name"
+        android:background="@drawable/rounded_grey"
+        android:hint="@string/measurement_value"
+        android:imeOptions="actionDone"
+        android:inputType="numberDecimal"
+        android:padding="@dimen/five_margin"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="@dimen/et_text_size" />
+
+
+</RelativeLayout>
+
+    <!--</LinearLayout>-->

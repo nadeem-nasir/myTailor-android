@@ -1,0 +1,114 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="@dimen/bn_margin"
+    android:background="@color/white"
+    tools:context="com.m.mytailorshop.Customer.NewCustomer">
+
+    <RelativeLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/margin_betwen_views"
+        android:layout_marginRight="@dimen/margin_betwen_views"
+        android:layout_marginTop="@dimen/margin_twenty"
+        android:orientation="vertical">
+
+        <RadioGroup
+            android:id="@+id/rg_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_customer_male"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/margin_twenty"
+                android:buttonTint="@color/black"
+                android:checked="true"
+                android:text="@string/male"
+                android:textColor="@color/black"
+                android:textSize="@dimen/et_text_size" />
+
+            <RadioButton
+                android:id="@+id/rb_customer_female"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/black"
+                android:text="@string/female"
+                android:textColor="@color/black"
+                android:textSize="@dimen/et_text_size" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/et_customer_first_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rg_container"
+            android:layout_marginTop="@dimen/margin_betwen_views"
+            android:background="@drawable/rounded_grey"
+            android:hint="@string/first_name"
+            android:maxLines="1"
+            android:padding="@dimen/views_padding"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="@dimen/et_text_size" />
+
+
+        <EditText
+            android:layout_below="@+id/et_customer_first_name"
+            android:id="@+id/et_customer_second_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_betwen_views"
+            android:background="@drawable/rounded_grey"
+            android:hint="@string/last_name"
+            android:maxLines="1"
+            android:padding="@dimen/views_padding"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/et_customer_phone_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/et_customer_second_name"
+            android:layout_marginTop="@dimen/margin_betwen_views"
+            android:background="@drawable/rounded_grey"
+            android:hint="@string/phone_number"
+            android:inputType="phone"
+            android:maxLines="1"
+            android:padding="@dimen/views_padding"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="@dimen/et_text_size" />
+
+        <Button
+            android:id="@+id/btn_add_customer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/et_customer_phone_number"
+            android:layout_marginTop="@dimen/margin_betwen_views"
+            android:background="@drawable/round_corner"
+            android:text="@string/save"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+
+        <ProgressBar
+            android:id="@+id/progressbar"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="30dp"
+            android:background="@color/white"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/circular_progress_bar"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+
+</RelativeLayout>

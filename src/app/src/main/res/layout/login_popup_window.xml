@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="300dp"
+    android:background="@drawable/signup_background"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tv_recover_pass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_twenty"
+        android:gravity="center"
+        android:padding="@dimen/views_padding"
+        android:text="@string/recover_password"
+        android:textColor="@color/white"
+        android:textSize="30sp" />
+
+
+    <EditText
+        android:id="@+id/et_dialog_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv_recover_pass"
+        android:background="@color/fullTransparent"
+        android:drawableLeft="@drawable/email"
+        android:drawablePadding="@dimen/margin_betwen_views"
+        android:hint="@string/email"
+        android:padding="@dimen/views_padding"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:textSize="@dimen/textSize" />
+
+    <View
+        android:id="@+id/div_one"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/divider_height"
+        android:layout_below="@id/et_dialog_email"
+        android:background="@color/divider" />
+
+
+    <android.support.v7.widget.AppCompatButton
+        android:id="@+id/dialog_ok"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/div_one"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/btn_green"
+        android:text="@string/recover_password"
+        android:textColor="@color/white" />
+
+    <android.support.v7.widget.AppCompatButton
+        android:id="@+id/dialog_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/dialog_ok"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/btn_green"
+        android:text="@string/cancel"
+        android:textColor="@color/white" />
+    <include
+        layout="@layout/progressbar"/>
+
+</RelativeLayout>

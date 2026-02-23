@@ -1,0 +1,57 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <dimen name="textSize">14dp</dimen>
+    <dimen name="bottomMargin">52dp</dimen>
+
+
+    <dimen name="card_toolbar_btn">40dp</dimen>
+
+    <dimen name="card_view_padding">1dp</dimen>
+    <dimen name="card_layout_padding">.5dp</dimen>
+    <dimen name="card_view_roundcorner">0dp</dimen>
+
+
+    <dimen name="axis_dist_from_label">5dp</dimen>
+
+    <dimen name="total_padding">12dp</dimen>
+    <dimen name="total_margin_top">22dp</dimen>
+
+    <!-- Axis thickness-->
+    <dimen name="axis_thickness">2dp</dimen>
+
+    <!-- Text Labels size -->
+    <dimen name="font_size">10dp</dimen>
+
+    <!-- Grid thickness-->
+    <dimen name="grid_thickness">1dp</dimen>
+
+
+    <!-- LineChartView -->
+    <!-- Dot region radius used on click -->
+    <dimen name="dot_region_radius">18dp</dimen>
+
+
+    <!-- BarChartView -->
+    <dimen name="bar_spacing">6dp</dimen>
+    <dimen name="set_spacing">3dp</dimen>
+    <dimen name="nav_header_vertical_spacing">8dp</dimen>
+    <dimen name="nav_header_height">176dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="margin_betwen_views">10dp</dimen>
+    <dimen name="views_padding">13dp</dimen>
+    <dimen name="et_text_size">14sp</dimen>
+    <dimen name="bn_margin">52dp</dimen>
+    <dimen name="margin_twenty">20dp</dimen>
+    <dimen name="forward_icon_size">16dp</dimen>
+    <dimen name="five_margin">5dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="thirty_margin">30dp</dimen>
+    <dimen name="fifteen_margin">15dp</dimen>
+    <dimen name="twenty_six">26dp</dimen>
+    <dimen name="three_margin">3dp</dimen>
+
+
+</resources>

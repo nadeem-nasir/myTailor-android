@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="@dimen/bottomMargin"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context="com.m.mytailorshop.Contact.ContactUsFrag">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/thirty_margin"
+        android:gravity="center"
+        android:text="Phone number : 03125290834 "
+        android:textColor="@color/black"
+        android:textSize="@dimen/et_text_size" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_betwen_views"
+        android:gravity="center"
+        android:text="Email : Farhantaga@gmail.com"
+        android:textColor="@color/black"
+        android:textSize="@dimen/et_text_size" />
+
+</LinearLayout>

@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Meradarzi</string>
+    <string name="title_activity_sign_up">SignUp</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_up_hint_name">Name</string>
+    <string name="title_activity_home_main">HomeMain</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="action_settings">Settings</string>
+    <string name="title_activity_bottom_bar">BottomBar</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="update_product">Update product</string>
+    <string name="title_activity_user_profile">User profile</string>
+    <string name="title_activity_user_search">User search</string>
+    <string name="title_activity_user_conatact_us">Conatact us</string>
+
+    <string name="postal_code">Postal code</string>
+    <string name="street_name">Street name</string>
+    <string name="second_phone_if_any">Second phone (if any)</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="save_order">Save order</string>
+    <string name="remarks">Remarks</string>
+    <string name="click_to_pick_delivery_date">Click to pick delivery date</string>
+    <string name="first_name">First name</string>
+    <string name="last_name">Last name</string>
+    <string name="save">Save</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="customer_name">Customer name</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="product_name">product name</string>
+    <string name="order_status">order status</string>
+    <string name="products_remarks">products remarks</string>
+    <string name="measurement">Measurement</string>
+    <string name="add_new_product">Add new product</string>
+    <string name="measurement_value">measurement value</string>
+    <string name="mark_as_close">Mark as close</string>
+    <string name="mark_as_completed">Mark as completed</string>
+    <string name="send_sms_to_customer">Send sms to customer</string>
+    <string name="cancel">Cancel</string>
+    <string name="tailor">Tailor</string>
+    <string name="user">User</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="phone_number_1">Phone number 1</string>
+    <string name="second_phone_optional">Second phone (Optional)</string>
+    <string name="select_country_name">Select country name</string>
+    <string name="creation_date">Creation date</string>
+    <string name="worker_name">worker name</string>
+    <string name="phone_number_3">Phone number 3</string>
+    <string name="business_name">Business name</string>
+    <string name="business_street_address">Business street address</string>
+    <string name="business_post_code">Business post code</string>
+    <string name="facebook_address">Facebook address</string>
+    <string name="business_website">Business website</string>
+    <string name="business_description">Business description</string>
+    <string name="about_us">About us</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="home_appointment">Home appointment</string>
+    <string name="male_garments">Male garments</string>
+    <string name="children_garments">Children garments</string>
+    <string name="tailor_sex">Tailor sex</string>
+    <string name="measurement_name">Measurement name</string>
+    <string name="enter_measurement">Enter measurement</string>
+    <string name="close">Close</string>
+    <string name="recover_password">Recover password</string>
+    <string name="name">Name</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forget_password">Forget password</string>
+    <string name="login">Login</string>
+    <string name="don_t_have_an_account">Don\'t have an account ?</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="already">Already member ?</string>
+    <string name="tailor_gender">Tailor gender</string>
+    <string name="number_of_moonths_e_g_2">Number of moonths e.g.2</string>
+
+</resources>

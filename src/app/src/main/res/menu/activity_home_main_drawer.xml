@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <!--<item-->
+            <!---->
+            <!--android:id="@+id/nav_create_order"-->
+            <!--android:icon="@drawable/order_icon"-->
+            <!--android:title="Create Order" />-->
+        <item
+            android:id="@+id/nav_create_customer"
+            android:icon="@drawable/customer_icon_black"
+            android:title="Create Customer" />
+        <item
+            android:id="@+id/nav_create_product"
+            android:icon="@drawable/product_icon_white"
+            android:title="Create Product" />
+        <item
+            android:id="@+id/nav_create_measurement"
+            android:icon="@drawable/measurement_icon"
+            android:title="Create Measurement Type" />
+        <item
+            android:id="@+id/nav_pending_orders"
+            android:icon="@drawable/order_icon"
+            android:title="View Pending orders" />
+        <item
+            android:id="@+id/nav_completed_orders"
+            android:icon="@drawable/order_icon"
+            android:title="View Completed orders" />
+        <item
+            android:id="@+id/nav_delievered_orders"
+            android:icon="@drawable/order_icon"
+            android:title="View Delivered orders" />
+        <item
+            android:id="@+id/nav_update_location"
+            android:icon="@drawable/country"
+            android:title="Update location" />
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/log_out_icon"
+            android:title="Logout" />
+    </group>
+
+
+</menu>
